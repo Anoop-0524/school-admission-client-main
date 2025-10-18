@@ -222,7 +222,7 @@ export default function Checkout() {
                     </Typography>
                     <ul type="disk">
                       <li>
-                      Submission of documents can be done from 2nd of December 2024, Monday to Saturday, between 9:00 a.m. and 11:00 a.m.
+                      Submission of documents can be done from 3rd November 2025, Monday to Saturday, between 9:00 a.m. and 1:00 p.m.
                       </li>
                     </ul>
                     </Grid>
@@ -239,6 +239,8 @@ export default function Checkout() {
                       <li>Proof of Residence: Telephone bill, electricity bill, passport, or rent agreement</li>
                       <li>Baptism Certificate (applicable for Christian students)</li>
                       <li>Student Caste Certificate (attach proof if applicable)</li>
+                      <li>Medical Certificate (mandatory in case of disability)</li>
+                      <li>Previous Year Marksheet (applicable for students applying for Grade 1 and further)</li>
                     </ul>
                   </Grid>
                   <Typography variant="h5" gutterBottom>

@@ -222,6 +222,10 @@ export default function StudentsForm({ handleChange, values, setValidateForm }) 
                 <MenuItem value={"Nursery"}>Nursery</MenuItem>
                 <MenuItem value={"Jr.KG"}>Jr.KG</MenuItem>
                 <MenuItem value={"Sr.KG"}>Sr.KG</MenuItem>
+                <MenuItem value={"Grade 1"}>Grade 1</MenuItem>
+                <MenuItem value={"Grade 2"}>Grade 2</MenuItem>
+                <MenuItem value={"Grade 3"}>Grade 3</MenuItem>
+                <MenuItem value={"Grade 4"}>Grade 4</MenuItem>
               </Select>
               <FormHelperText error>{errors.subcaste?.message}</FormHelperText>
             </FormControl>
